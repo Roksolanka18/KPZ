@@ -4,9 +4,9 @@ import { HttpClientModule } from '@angular/common/http'; // Зазвичай п�
 
 // Імпортуйте ваші елементи з Частини 1
 import { AppComponent } from './app.component';
-import { AppRoutingModule } from './app-routing.module';
-import { TitleCasePipe } from './title-case-pipe'; // Якщо ви генерували
-import { HighlightDirective } from './highlight.directive'; // Якщо ви генерували
+import { AppRoutingModule } from './app-routing.module'; // Ми перейменуємо AppRoutes на AppRoutingModule
+import { TitleCasePipe } from './shared/pipes/title-case-pipe'; // Якщо ви генерували
+import { HighlightDirective } from './shared/directives/highlight.directive'; // Якщо ви генерували
 import { HomeComponent } from './home/home.component'; // Якщо ви генерували
 
 @NgModule({
